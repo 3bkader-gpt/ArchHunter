@@ -1,0 +1,37 @@
+# runtime output and local state
+outputs/
+ci-outputs/
+Runtime/outputs/
+*.db
+*.sqlite
+session_*.json
+
+# secrets and local config
+.env
+*.env
+*.pem
+*.key
+id_rsa*
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# go
+bin/
+*.exe
+*.test
+*.out
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local scratch
+*.log
+scratch/
