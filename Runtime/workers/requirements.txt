@@ -1,5 +1,5 @@
 # Python dependencies for the ArchHunter inference workers.
 # The generated gRPC stubs in proto/ require these runtime versions.
 
-grpcio==1.80.0
-protobuf==6.31.1
+grpcio==1.86.0
+protobuf==7.37.0
